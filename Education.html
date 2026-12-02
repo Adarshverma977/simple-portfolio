@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="education.css" />
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .navbar {
+      height: 90px;
+      background-color: #172635;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+    }
+    .logo {
+      color: white;
+      font-size: 46px;
+      font-weight: bold;
+    }
+    .logo span {
+      color: #087cff;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 45px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      padding-bottom: 10px;
+    }
+    .nav-links a:hover,
+    .nav-links .active {
+      color: #087cff;
+    }
+    .nav-links .active {
+      border-bottom: 3px solid #087cff;
+    }
+  </style>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">Adarsh<span>.</span></div>
+        <ul class="nav-links">
+          <li><a href="./Home.html">Home</a></li>
+          <li><a href="./About.html">About</a></li>
+          <li><a href="./Skills.html">Skills</a></li>
+          <li><a href="./Education.html" class="active">Education</a></li>
+          <li><a href="./Projects.html">Projects</a></li>
+          <li><a href="./Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="education-section">
+        <!-- ================= HEADING ================= -->
+
+        <div class="education-heading">
+          <p class="section-label">MY EDUCATION</p>
+
+          <h1>
+            Building My
+            <span>Future</span>
+          </h1>
+
+          <p class="education-intro">
+            My education has been the foundation of my skills, knowledge and
+            personality.
+
+            <br />
+
+            Here's a quick overview of my academic journey.
+          </p>
+        </div>
+
+        <!-- ================= EDUCATION CARDS ================= -->
+        <marquee behavior="" direction="left" scrollamount="10">
+          <div class="education-cards">
+            <!-- 10th -->
+
+            <article class="education-card school-card">
+              <div class="education-icon">
+                <img src="./icons/school-bag.png" alt="" />
+              </div>
+
+              <div class="education-info">
+                <h2>10th (High School)</h2>
+
+                <h3>2019</h3>
+
+                <p>Gurukul Senior Secondary School</p>
+
+                <p>
+                  Built a strong foundation <br />
+                  in core subjects.
+                </p>
+              </div>
+            </article>
+
+            <!-- 12th -->
+
+            <article class="education-card higher-card">
+              <div class="education-icon">
+                <img src="./icons/school.png" alt="" />
+              </div>
+
+              <div class="education-info">
+                <h2>12th (Higher Secondary)</h2>
+
+                <h3>2021</h3>
+
+                <p>Gurukul Senior Secondary School</p>
+
+                <p>
+                  Explored my interest <br />
+                  in Science and Technology.
+                </p>
+              </div>
+            </article>
+
+            <!-- BTECH -->
+
+            <article class="education-card college-card">
+              <div class="education-icon">
+                <img src="./icons/college.png" alt="" />
+              </div>
+
+              <div class="education-info">
+                <h2>B.Tech (Computer Science)</h2>
+
+                <h3>2022 - 2026</h3>
+
+                <p>Technocrats Institute of Technology, Bhopal</p>
+
+                <p>
+                  Learning, building and <br />
+                  growing every day.
+                </p>
+              </div>
+            </article>
+
+            <!-- FUTURE -->
+
+            <article class="education-card future-card">
+              <div class="education-icon">
+                <img src="./icons/achieving-goals.png" alt="" />
+              </div>
+
+              <div class="education-info">
+                <h2>Future Goals</h2>
+
+                <h3>2026+</h3>
+
+                <p>
+                  To become a skilled Software Engineer <br />
+                  and make a positive impact <br />
+                  in the tech world.
+                </p>
+              </div>
+            </article>
+          </div>
+        </marquee>
+
+        <!-- ================= BOTTOM AREA ================= -->
+
+        <div class="education-bottom">
+          <!-- ACADEMIC TABLE -->
+
+          <section class="academic-box">
+            <div class="academic-header">
+              <div>
+                <!-- <span class="academic-icon"> 📊 </span> -->
+                <img src="./icons/profit.png" alt="" class="academic-icon" />
+
+                <h2>Academic Details</h2>
+              </div>
+
+              <p>🎓 Knowledge is a lifelong investment.</p>
+            </div>
+
+            <!-- TABLE -->
+
+            <div class="table-container">
+              <table>
+                <thead>
+                  <tr>
+                    <th>S.No</th>
+
+                    <th>Qualification</th>
+
+                    <th>Institute / School</th>
+
+                    <th>Year</th>
+
+                    <th>Percentage / CGPA</th>
+
+                    <th>Status</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>1</td>
+
+                    <td>10th</td>
+
+                    <td>Gurukul Senior Secondary School</td>
+
+                    <td>2019</td>
+
+                    <td>74%</td>
+
+                    <td>
+                      <span class="status completed"> Completed </span>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>2</td>
+
+                    <td>12th</td>
+
+                    <td>Gurukul Senior Secondary School</td>
+
+                    <td>2021</td>
+
+                    <td>79%</td>
+
+                    <td>
+                      <span class="status completed"> Completed </span>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>3</td>
+
+                    <td>B.Tech (CSE)</td>
+
+                    <td>Technocrats Institute of Technology, Bhopal</td>
+
+                    <td>2022 - 2026</td>
+
+                    <td>7.62 CGPA</td>
+
+                    <td>
+                      <span class="status completed"> Completed </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .navbar {
+      height: 90px;
+      background-color: #172635;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+    }
+    .logo {
+      color: white;
+      font-size: 46px;
+      font-weight: bold;
+    }
+    .logo span {
+      color: #087cff;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 45px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      padding-bottom: 10px;
+    }
+    .nav-links a:hover,
+    .nav-links .active {
+      color: #087cff;
+    }
+    .nav-links .active {
+      border-bottom: 3px solid #087cff;
+    }
+  </style>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">Adarsh<span>.</span></div>
+        <ul class="nav-links">
+          <li><a href="./Home.html">Home</a></li>
+          <li><a href="./About.html">About</a></li>
+          <li><a href="./Skills.html">Skills</a></li>
+          <li><a href="./Education.html">Education</a></li>
+          <li><a href="./Projects.html">Projects</a></li>
+          <li><a href="./Contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ================= CONTACT PAGE ================= -->
+
+    <main>
+      <section class="contact-section">
+        <!-- ================= HEADING ================= -->
+
+        <div class="contact-heading">
+          <p class="contact-label">GET IN TOUCH</p>
+
+          <h1>Contact <span>Me</span></h1>
+
+          <p class="contact-intro">
+            I'm always open to new opportunities, interesting projects
+
+            <br />
+
+            and meaningful conversations. Feel free to reach out —
+
+            <br />
+
+            I'll try my best to get back to you!
+          </p>
+        </div>
+
+        <!-- ================= CONTACT CONTENT ================= -->
+
+        <div class="contact-container">
+          <!-- ==================================================
+                     LEFT SIDE
+                ================================================== -->
+
+          <div class="contact-left">
+            <!-- EMAIL -->
+
+            <div class="contact-info-card">
+              <div class="contact-icon email-icon">✉</div>
+
+              <div>
+                <h3>Email</h3>
+
+                <p>adarshtomar977@gmail.com</p>
+              </div>
+            </div>
+
+            <!-- PHONE -->
+
+            <div class="contact-info-card">
+              <div class="contact-icon phone-icon">☎</div>
+
+              <div>
+                <h3>Phone</h3>
+
+                <p>+91 96303 30977</p>
+              </div>
+            </div>
+
+            <!-- LOCATION -->
+
+            <div class="contact-info-card">
+              <div class="contact-icon location-icon">●</div>
+
+              <div>
+                <h3>Location</h3>
+
+                <p>Pune, Maharashtra, India</p>
+              </div>
+            </div>
+
+            <!-- LINKEDIN -->
+
+            <div class="contact-info-card">
+              <div class="contact-icon linkedin-icon">in</div>
+
+              <div>
+                <h3>LinkedIn</h3>
+
+                <p>linkedin.com/in/adarsh</p>
+              </div>
+            </div>
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="follow-section">
+              <h3>FOLLOW ME</h3>
+
+              <div class="social-links">
+                <a href="#" class="github">
+                  <img src="./icons/github.png" alt="" />
+                </a>
+
+                <a href="#" class="linkedin">
+                  <img src="./icons/linkedin.png" alt="" />
+                </a>
+
+                <a href="#" class="twitter">
+                  <img src="./icons/twitter.png" alt="" />
+                </a>
+
+                <a href="#" class="instagram">
+                  <img src="./icons/instagram.png" alt="" />
+                </a>
+
+                <a href="#" class="youtube">
+                  <img src="./icons/youtube.png" alt="" />
+                </a>
+              </div>
+
+              <p class="connect-text">Let's stay connected!</p>
+            </div>
+          </div>
+
+          <!-- ==================================================
+                     RIGHT SIDE - FORM
+                ================================================== -->
+
+          <div class="contact-form-box">
+            <!-- FORM HEADER -->
+
+            <div class="form-header">
+              <div class="form-title">
+                <span class="send-icon"> ➤ </span>
+
+                <h2>Send Me a Message</h2>
+              </div>
+
+              <p class="response-time">
+                I usually respond within 24 hours
+
+                <span class="online-dot"></span>
+              </p>
+            </div>
+
+            <!-- FORM -->
+
+            <form>
+              <!-- NAME + EMAIL -->
+
+              <div class="form-row">
+                <div class="input-group">
+                  <img src="./icons/account.png" alt="" />
+
+                  <input type="text" placeholder="Your Name" required />
+                </div>
+
+                <div class="input-group">
+                  <img src="./icons/mail.png" alt="" />
+
+                  <input type="email" placeholder="Your Email" required />
+                </div>
+              </div>
+
+              <!-- SUBJECT -->
+
+              <div class="input-group full-input">
+                <img src="./icons/assessment.png" alt="" />
+
+                <select required>
+                  <option value="">Select Subject</option>
+
+                  <option value="job">Job Opportunity</option>
+
+                  <option value="project">Project Discussion</option>
+
+                  <option value="collaboration">Collaboration</option>
+
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <!-- MESSAGE -->
+
+              <div class="textarea-group">
+                <span> ▤ </span>
+
+                <textarea
+                  placeholder="Your Message..."
+                  rows="6"
+                  required
+                ></textarea>
+              </div>
+
+              <!-- SEND BUTTON -->
+
+              <button type="submit" class="send-button">
+                <span> 🚀 </span>
+
+                Send Message
+
+                <strong> → </strong>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

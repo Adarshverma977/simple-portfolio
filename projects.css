@@ -1,0 +1,569 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ==================================================
+   PROJECTS PAGE
+================================================== */
+
+.projects-section {
+
+    min-height: 100vh;
+
+    padding: 35px 3% 35px;
+
+    background-image:
+        url("./images/projects\ bg.jpeg");
+
+    background-size: 100% 100%;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+}
+
+
+/* ==================================================
+   HEADING
+================================================== */
+
+.projects-heading {
+
+    text-align: center;
+
+    max-width: 800px;
+
+    margin: 0 auto 25px;
+
+}
+
+
+.section-label {
+
+    color: #146bc7;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.projects-heading h1 {
+
+    font-size: 50px;
+
+    color: #142438;
+
+    line-height: 1.1;
+
+    margin-bottom: 15px;
+
+}
+
+
+.projects-heading h1 span {
+
+    color: #087cff;
+
+}
+
+
+.projects-intro {
+
+    color: #536273;
+
+    font-size: 17px;
+
+    line-height: 1.45;
+
+}
+
+
+
+/* ==================================================
+   FILTER BUTTONS
+================================================== */
+
+.project-filters {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.filter {
+
+    border: none;
+
+    background-color: #e8eef5;
+
+    color: #172536;
+
+    padding: 11px 25px;
+
+    border-radius: 25px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+}
+
+
+.filter.active {
+
+    background-color: #087cff;
+
+    color: white;
+
+}
+
+
+
+/* ==================================================
+   PROJECT GRID
+================================================== */
+
+.project-grid {
+
+    max-width: 1480px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+
+}
+
+
+
+/* ==================================================
+   PROJECT CARD
+================================================== */
+
+.project-card {
+
+    background-color:
+        rgba(255, 255, 255, 0.88);
+
+    border: 1px solid #e3eaf1;
+
+    border-radius: 12px;
+
+    padding: 12px;
+
+    display: grid;
+
+    grid-template-columns:
+        48% 52%;
+
+    gap: 15px;
+
+    min-height: 225px;
+
+}
+
+
+.project-card:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.07);
+
+}
+
+
+
+/* ==================================================
+   PROJECT IMAGE
+================================================== */
+
+.project-image {
+
+    width: 100%;
+
+    height: 205px;
+
+    overflow: hidden;
+
+    border-radius: 8px;
+
+}
+
+
+.project-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+
+/* ==================================================
+   PROJECT CONTENT
+================================================== */
+
+.project-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+}
+
+
+.project-content h2 {
+
+    color: #111d2d;
+
+    font-size: 19px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.project-content > p {
+
+    color: #536273;
+
+    font-size: 14px;
+
+    line-height: 1.45;
+
+    margin-bottom: 12px;
+
+}
+
+
+
+/* ==================================================
+   TECH STACK
+================================================== */
+
+.tech-stack {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    margin-bottom: 13px;
+
+}
+
+
+.tech-stack span {
+
+    padding: 6px 11px;
+
+    border-radius: 15px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+
+/* TECHNOLOGY COLORS */
+
+.tech-stack .html {
+
+    background-color: #ffe1d0;
+
+    color: #d75b19;
+
+}
+
+
+.tech-stack .css {
+
+    background-color: #dceeff;
+
+    color: #0875d1;
+
+}
+
+
+.tech-stack .javascript {
+
+    background-color: #fff0a9;
+
+    color: #735c00;
+
+}
+
+
+.tech-stack .react {
+
+    background-color: #d9f6ff;
+
+    color: #087d9e;
+
+}
+
+
+.tech-stack .node {
+
+    background-color: #dff8e7;
+
+    color: #218047;
+
+}
+
+
+.tech-stack .mongodb {
+
+    background-color: #d9f6e6;
+
+    color: #16864b;
+
+}
+
+
+.tech-stack .express {
+
+    background-color: #dff8e7;
+
+    color: #237647;
+
+}
+
+
+.tech-stack .socket {
+
+    background-color: #e0ecff;
+
+    color: #246bc0;
+
+}
+
+
+
+/* ==================================================
+   PROJECT BUTTONS
+================================================== */
+
+.project-buttons {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+.project-buttons a {
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+.view-code {
+
+    color: #087cff;
+
+}
+
+
+.view-code span {
+
+    color: #111;
+
+    margin-right: 4px;
+
+}
+
+
+.live-demo {
+
+    border: 1px solid #087cff;
+
+    color: #087cff;
+
+    padding: 7px 12px;
+
+    border-radius: 5px;
+
+}
+
+
+.live-demo:hover {
+
+    background-color: #087cff;
+
+    color: white;
+
+}
+
+
+
+/* ==================================================
+   MORE PROJECTS
+================================================== */
+
+.more-projects {
+
+    max-width: 850px;
+
+    margin: 25px auto 0;
+
+    padding: 18px;
+
+    text-align: center;
+
+    background-color:
+        rgba(190, 221, 247, 0.9);
+
+    border-radius: 12px;
+
+}
+
+
+.more-projects h2 {
+
+    color: #142438;
+
+    font-size: 20px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.more-projects p {
+
+    color: #536273;
+
+    font-size: 14px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.more-projects a {
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: white;
+
+    background-color: #087cff;
+
+    padding: 9px 25px;
+
+    border-radius: 20px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+.more-projects a span {
+
+    margin-left: 8px;
+
+}
+
+/* @media (max-width: 1100px) {
+
+    .project-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+} */
+
+
+/* @media (max-width: 700px) {
+
+    .projects-section {
+
+        padding: 30px 20px;
+
+        background-size: cover;
+
+    }
+
+
+    .projects-heading h1 {
+
+        font-size: 38px;
+
+    }
+
+
+    .project-filters {
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .project-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .project-card {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .project-image {
+
+        height: 220px;
+
+    }
+
+} */

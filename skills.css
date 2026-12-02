@@ -1,0 +1,481 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ==================================================
+   SKILLS PAGE
+================================================== */
+
+.skills-section {
+  min-height: 100vh;
+
+  padding: 45px 3%;
+
+  background-image: url("images/skills\ bg.jpeg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+
+}
+
+
+/* ==================================================
+   HEADING
+================================================== */
+
+.skills-heading {
+  text-align: center;
+
+  max-width: 850px;
+
+  margin: 0 auto 30px;
+}
+
+.skills-heading>p {
+  color: #15529b;
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 20px;
+}
+
+.skills-heading h1 {
+  font-size: 48px;
+
+  color: #142438;
+
+  margin-bottom: 12px;
+}
+
+.skills-heading h1 span {
+  color: #1675ed;
+}
+
+.skills-heading article {
+  font-size: 18px;
+
+  color: #536273;
+
+  line-height: 1.5;
+}
+
+
+/* ==================================================
+   SKILL CARDS
+================================================== */
+
+.skill-cards {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+
+  max-width: 1450px;
+
+  margin: auto;
+}
+
+
+.skill-card {
+  padding: 25px;
+
+  border-radius: 5px;
+
+  min-height: 390px;
+}
+
+
+/* CARD BACKGROUNDS */
+
+.frontend {
+  background-color: rgba(220, 236, 249, 0.9);
+}
+
+.backend {
+  background-color: rgba(220, 255, 244, 0.9);
+}
+
+.tools {
+  background-color: rgba(254, 243, 209, 0.9);
+}
+
+.other {
+  background-color: rgba(237, 217, 249, 0.9);
+}
+
+
+/* ==================================================
+   CARD TITLE
+================================================== */
+
+.skill-title {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin-bottom: 25px;
+}
+
+.skill-main-icon img {
+  /* width: 55px; */
+
+  height: 55px;
+
+  background-color: rgba(255, 255, 255, 0.55);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 27px;
+}
+
+.skill-title h2 {
+  font-size: 20px;
+
+  color: #172536;
+
+  margin-bottom: 7px;
+}
+
+.skill-title p {
+  font-size: 15px;
+
+  color: #526273;
+
+  line-height: 1.4;
+}
+
+
+/* ==================================================
+   SKILLS
+================================================== */
+
+.skill-item {
+  margin-bottom: 20px;
+}
+
+.skill-name {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 8px;
+}
+
+.skill-name img {
+  width: 30px;
+
+  text-align: center;
+
+  font-size: 20px;
+}
+
+.skill-name p {
+  flex: 1;
+
+  margin: 0;
+
+  font-size: 16px;
+
+  color: #293a4d;
+}
+
+.skill-name strong {
+  font-size: 14px;
+
+  color: #455466;
+}
+
+
+/* ==================================================
+   PROGRESS BAR
+================================================== */
+
+.progress {
+  height: 7px;
+
+  background-color: rgba(190, 207, 224, 0.5);
+
+  border-radius: 10px;
+
+  margin-left: 40px;
+}
+
+.progress-bar {
+  height: 100%;
+
+  background-color: #2183ed;
+
+  border-radius: 10px;
+}
+
+
+/* FRONTEND */
+
+.html {
+  width: 90%;
+}
+
+.css {
+  width: 85%;
+}
+
+.javascript {
+  width: 80%;
+}
+
+.react {
+  width: 75%;
+}
+
+
+/* BACKEND */
+
+.node {
+  width: 80%;
+}
+
+.express {
+  width: 75%;
+}
+
+.mongodb {
+  width: 70%;
+}
+
+.java {
+  width: 65%;
+}
+
+
+/* TOOLS */
+
+.git {
+  width: 80%;
+}
+
+.github {
+  width: 85%;
+}
+
+.vscode {
+  width: 90%;
+}
+
+.postman {
+  width: 75%;
+}
+
+
+/* OTHER */
+
+.problem {
+  width: 85%;
+}
+
+.communication {
+  width: 80%;
+}
+
+.teamwork {
+  width: 85%;
+}
+
+.time {
+  width: 75%;
+}
+
+
+/* ==================================================
+   BOTTOM
+================================================== */
+
+.skills-bottom {
+  /* max-width: 1450px;
+
+  margin: 40px auto 0;
+
+  display: grid;
+
+  grid-template-columns: 1.5fr repeat(4, 1fr);
+
+  gap: 18px;
+
+  align-items: center; */
+
+  width: 100%;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding-left: 330px;
+  padding-right: 360px;
+}
+
+
+/* ==================================================
+   QUOTE
+================================================== */
+
+.skills-quote {
+  padding: 15px;
+
+  color: #243b55;
+}
+
+.skills-quote p {
+  font-size: 25px;
+
+  font-style: italic;
+
+  line-height: 1.4;
+
+  margin-bottom: 10px;
+}
+
+.skills-quote small {
+  display: block;
+
+  text-align: right;
+
+  color: #526273;
+
+  font-size: 14px;
+}
+
+
+/* ==================================================
+   STAT CARDS
+================================================== */
+
+.stat-card {
+  min-height: 135px;
+
+  padding: 18px;
+
+  text-align: center;
+
+  border-radius: 10px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.stat-card span {
+  font-size: 27px;
+
+  margin-bottom: 5px;
+}
+
+.stat-card strong {
+  font-size: 23px;
+
+  color: #142438;
+}
+
+.stat-card p {
+  margin-top: 5px;
+
+  font-size: 14px;
+
+  color: #526273;
+}
+
+
+/* STAT COLORS */
+
+.stat-card.blue {
+  background-color: rgba(220, 236, 249, 0.9);
+}
+
+.stat-card.green {
+  background-color: rgba(220, 255, 244, 0.9);
+}
+
+.stat-card.yellow {
+    background-color: rgba(254, 243, 209, 0.9);
+}
+
+.stat-card.purple {
+  background-color: rgba(237, 217, 249, 0.9);
+}
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+/* @media (max-width: 1100px) {
+
+  .skill-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-bottom {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-quote {
+    grid-column: span 2;
+
+    text-align: center;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .skills-section {
+    padding: 35px 20px;
+  }
+
+  .skills-heading h1 {
+    font-size: 35px;
+  }
+
+  .skills-heading article {
+    font-size: 16px;
+  }
+
+  .skill-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-quote {
+    grid-column: auto;
+  }
+
+} */
+
+

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABOUT | Ritik</title>
+  </head>
+  <link rel="stylesheet" href="about.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .navbar {
+      height: 90px;
+      background-color: #172635;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+    }
+    .logo {
+      color: white;
+      font-size: 46px;
+      font-weight: bold;
+    }
+    .logo span {
+      color: #087cff;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 45px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      padding-bottom: 10px;
+    }
+    .nav-links a:hover,
+    .nav-links .active {
+      color: #087cff;
+    }
+    .nav-links .active {
+      border-bottom: 3px solid #087cff;
+    }
+  </style>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">Adarsh<span>.</span></div>
+        <ul class="nav-links">
+          <li><a href="./Home.html">Home</a></li>
+          <li><a href="./About.html" class="active">About</a></li>
+          <li><a href="./Skills.html">Skills</a></li>
+          <li><a href="./Education.html">Education</a></li>
+          <li><a href="./Projects.html">Projects</a></li>
+          <li><a href="./Contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="about-section">
+      <!-- LEFT: PROFILE -->
+
+      <div class="profile-card">
+        <img src="./images/about image.jpg" alt="Ritik" />
+
+        <div class="profile-quote">
+          <p>"Consistent Learning Creates Great Results"</p>
+        </div>
+      </div>
+
+      <!-- CENTER: ABOUT CONTENT -->
+
+      <section class="about-content">
+        <p class="section-label">ABOUT ME</p>
+
+        <h1>
+          Get to Know
+          <span>Me Better</span>
+        </h1>
+
+        <p>
+          Hello! My name is Adarsh. I am a Computer Science student and an
+          aspiring Full Stack Developer. I enjoy learning new technologies,
+          solving real-world problems, and building meaningful web applications.
+          I am passionate about technology and always eager to explore, learn,
+          and grow.
+        </p>
+
+        <p>
+          Apart from coding, I love reading tech blogs, watching educational
+          content, and working on personal projects. My goal is to become a
+          professional software engineer and create solutions that make a
+          positive impact.
+        </p>
+
+        <!-- PERSONAL DETAILS -->
+
+        <div class="details">
+          <div>
+            <span class="icon">👤</span>
+            <strong>Name:</strong>
+            <span>Adarsh</span>
+          </div>
+
+          <div>
+            <span class="icon">🎓</span>
+            <strong>Role:</strong>
+            <span>Student / Fresher</span>
+          </div>
+
+          <div>
+            <span class="icon">📍</span>
+            <strong>Location:</strong>
+            <span>Pune, India</span>
+          </div>
+
+          <div>
+            <span class="icon">❤️</span>
+            <strong>Interest:</strong>
+            <span>Web Development</span>
+          </div>
+
+          <div>
+            <span class="icon">✉️</span>
+            <strong>Email:</strong>
+            <span>adarshtomar977@gmail.com</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT: HIGHLIGHTS -->
+
+      <aside class="highlights">
+        <p class="quote">
+          "Same Student,
+          <br />
+          Bigger Dreams"
+        </p>
+
+        <div class="highlight-card blue">
+          <div class="highlight-icon">💻</div>
+
+          <div>
+            <h3>Always Learning</h3>
+
+            <p>Exploring new technologies every day.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card green">
+          <div class="highlight-icon">🎯</div>
+
+          <div>
+            <h3>Focused</h3>
+
+            <p>Building skills for a better future.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card purple">
+          <div class="highlight-icon">💡</div>
+
+          <div>
+            <h3>Passionate</h3>
+
+            <p>Turning ideas into real projects.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card red">
+          <div class="highlight-icon">👥</div>
+
+          <div>
+            <h3>Open to Opportunities</h3>
+
+            <p>Let's connect and create something amazing!</p>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </body>
+</html>
